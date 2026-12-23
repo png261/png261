@@ -13,9 +13,6 @@ I build multi-agent systems, RAG applications and cloud infrastructure on AWS. I
 - Developed LLM workflows that generate structured exercises from the extracted text
 - Built a RAG chatbot with CopilotKit that answers questions about lessons and can operate the live UI
 
-**Freelance AWS Quick Support** · August 2026 – Present
-- Support enterprise users with AWS Quick, data reporting and business intelligence workflows
-
 ## Featured projects
 
 ### [InfraQ: AI-powered IaC deployment and drift operations](https://github.com/png261/infraQ)
