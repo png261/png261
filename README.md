@@ -21,14 +21,6 @@ Graduation thesis. A 7-agent system that generates AWS Infrastructure as Code an
 - Repair loop that combines static analysis with an emulated AWS environment
 - `Terraform / OpenTofu` `Python` `AWS Bedrock AgentCore` `Strands Agents` `Rego / OPA` `Docker`
 
-### [Supplier Catalog: fault-tolerant sync engine](https://github.com/png261/supplier-catalog)
-Synchronizes batched supplier updates with idempotency, quarantine for bad records and checkpoint recovery. [Live demo](https://supplier-catalog-frontend.pages.dev)
-- `Go` `SQLite` `React` `Docker` `CI/CD`
-
-### [MTEval: benchmark for metamorphic testing](https://github.com/mteval-bench/mteval)
-Research benchmark covering 11 C/C++ systems and 52,092 test pairs. I lead the 7-person team. [Dataset](https://doi.org/10.5281/zenodo.24424157)
-- `Python` `C/C++`
-
 ### [Michi: AI-powered task manager](https://github.com/png261/Michi)
 Task manager with an AI chatbot, smart date parsing and a timeline view. [Live demo](https://michi-ai.vercel.app)
 - `Next.js` `TypeScript` `tRPC` `Prisma` `PostgreSQL` `AI SDK`
