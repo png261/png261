@@ -4,7 +4,7 @@
 
 I build multi-agent systems, RAG applications and cloud infrastructure on AWS. I hold 7 AWS certifications and am studying for an MSc in Computer Science at HUST, researching AI for cloud, anomaly detection and root cause analysis for microservices.
 
-[CV](https://phuong-cv.vercel.app) · [LinkedIn](https://linkedin.com/in/png261)
+[LinkedIn](https://linkedin.com/in/png261)
 
 ## Experience
 
